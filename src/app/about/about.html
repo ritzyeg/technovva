@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="about.css">
+</head>
+<body>
+  <div class="container text-center p-5">
+  <div class="row">
+    <div class="col">
+      <img src="https://imgcdn.stablediffusionweb.com/2024/12/9/c0bbaf91-0005-43ec-b059-9d99fe44d992.jpg" width="100%" height="400px">
+    </div>
+    <div class="col">
+       <b><h5 class="technova-title"> TechNovva Solutions</h5></b>
+       <p class="technova-desc">TechNovva Solutions is a technology-driven company focused on delivering innovative digital solutions for businesses. We specialize in AI-powered applications, cloud services, and data analytics platforms that help organizations stay competitive in a rapidly evolving digital world.
+
+      <p class="technova-desc">Our mission is to bridge the gap between technology and business by providing reliable, scalable, and efficient solutions that create measurable impact.</p>
+    </div>
+  </div>
+</div>
+<!--<app-card></app-card>
+<app-card></app-card>-->
+<div class="container text-center">
+  <div class="row">
+    @for (item of cardData; track item.id) {
+  <div class="col">
+      <app-card [data]="item"></app-card>
+       <!--about.ts ill variable  illa to get that data so go to card.ts create variable then card.html ill content ittu move to about.ts then about.html for loop items to carddata column to card next card.ts data injection
+    go to about.ts no variable so go to card.ts create variable go to card.html give data then about.html ill poyi for loop change--></div>
+} @empty {
+  <li>There are no items.</li>
+}
+  </div>
+</div>
+
+</body>
+</html>

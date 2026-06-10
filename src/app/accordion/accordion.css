@@ -1,0 +1,12 @@
+.accordion-button{
+    font-size: 18px;
+    font-weight: 600;
+    background-color: #d5d3f0 !important;  
+    color: #1f1a3a;
+}
+
+.accordion-body{
+    font-size: 16px;
+    background-color: #f5f4f4f9;;
+
+}

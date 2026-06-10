@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="product.css">
+</head>
+<body>
+    <div class="container products-page">
+
+  <div class="row g-4 justify-content-center">
+
+    @for (item of cardData; track item.id) {
+      <div class="col-lg-3 col-md-4 col-sm-6 d-flex">
+        <app-product-card [data]="item"></app-product-card>
+      </div>
+    }
+
+    @empty {
+      <div class="col-12">
+        <p>No products found</p>
+      </div>
+    }
+
+  </div>
+
+</div>
+</body>
+</html>

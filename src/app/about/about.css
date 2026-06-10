@@ -1,0 +1,18 @@
+body{
+    background-color: rgba(188, 173, 226, 0.778);
+}
+.technova-title {
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 2.5rem;
+  text-shadow: 0 0 8px #7b5cff,
+               0 0 16px #7b5cff,
+               0 0 24px #5a3dff;
+}
+.technova-desc {
+  color: #1f1f1f;  
+  font-size: 1.2rem;  
+  line-height: 1.6;
+  margin-top: 10px;
+  font-weight: 500;
+}

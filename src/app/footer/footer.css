@@ -1,0 +1,32 @@
+.technova-footer {
+  background: #1f1f2e;
+  color: #ffffff;
+  padding: 30px 20px;
+  margin-top: 40px;
+}
+
+.footer-content h6 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.footer-content p {
+  color: #cfcfcf;
+  margin-bottom: 15px;
+}
+
+.footer-links {
+  margin-bottom: 15px;
+}
+
+.footer-links a {
+  color: #ffffff;
+  margin: 0 10px;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.footer-links a:hover {
+  color: #7b5cff;
+}
